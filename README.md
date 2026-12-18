@@ -83,3 +83,4 @@ cd ../muzaya-talents-backend && php artisan serve   # comptes de démo : japhet.
 - File d'envoi hors-ligne : les brouillons restent sur l'appareil, sans envoi automatique au retour du réseau.
 - Remplacer les images de démonstration (picsum.photos) par de vraies photos de talents.
 - Connexion Google et tableau de bord d'administration web.
+# muzaya-talents-frontend
